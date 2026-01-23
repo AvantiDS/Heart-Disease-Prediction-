@@ -1,4 +1,4 @@
-![Project Banner](images/project-banner.png)
+
 <p align="center">
   <img src="images/project-banner.png" alt="Project Banner" width="100%">
 </p>
@@ -6,7 +6,7 @@
 ## Heart Disease Prediction using Machine Learning
 
 ## Project Backgroud
-Cardiovascular diseases(CVD) are among the leading global causes of death. This project analyzes patient records to uncover key risk factors and build a predictive model for early heart‑disease detection. It includes data cleaning, EDA, statistical insights, machine learning and a Tableau dashboard for visual storytelling.
+Heart diseases are among the leading global causes of death. This project analyzes patient records to uncover key risk factors and build a predictive model for early heart‑disease detection. It includes data cleaning, EDA, statistical insights, machine learning and a Tableau dashboard for visual storytelling.
 
 ## Objective
 Predict the likelihood of heart disease using patient health data.
@@ -31,12 +31,12 @@ Predict the likelihood of heart disease using patient health data.
 
 - Exploratory Data Analysis (EDA)
   - Identified categorical variables and visualized distributions.
-  - Analyzed CVD occurrence across age groups.
+  - Analyzed heart disease occurrence across age groups.
   - Investigated resting blood pressure anomalies.
   - Explored gender composition and its relationship to CVD.
 
 - Feature Relationships
-  - Cholesterol vs CVD.
+  - Cholesterol vs Heart Disease.
   - Peak exercise metrics vs heart attack likelihood.
   - Thalassemia and other clinical predictors.
   - Pair plots to visualize multi‑variable relationships.
@@ -52,7 +52,7 @@ Predict the likelihood of heart disease using patient health data.
   - Highlighted patterns useful for clinical decision‑making.
 
 ## Key Outcome
-- Identified major predictors of cardiovascular disease.
+- Identified major predictors of Heart disease.
 - Achieved ~81% model accuracy.
 - Built a Tableau dashboard for clear, actionable insights.
 - Demonstrated a complete end‑to‑end analytics workflow.
